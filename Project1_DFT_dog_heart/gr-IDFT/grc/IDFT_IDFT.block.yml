@@ -1,0 +1,25 @@
+id: IDFT_IDFT
+label: IDFT
+category: '[IDFT]'
+
+templates:
+  imports: from gnuradio import IDFT
+  make: IDFT.IDFT(${vlen})
+
+parameters:
+- id: vlen
+  label: Vector Length
+  dtype: int
+  default: 2048
+
+inputs:
+- label: in
+  dtype: float
+  vlen: ${vlen}
+
+outputs:
+- label: out
+  dtype: float
+  vlen: ${vlen}
+
+file_format: 1

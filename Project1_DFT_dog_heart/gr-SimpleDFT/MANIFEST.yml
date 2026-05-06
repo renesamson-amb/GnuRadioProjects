@@ -1,0 +1,18 @@
+title: The SIMPLEDFT OOT Module
+version: 1.0
+brief: A basic DFT implementation
+tags: # Tags are arbitrary, but look at CGRAN what other authors are using
+  - sdr
+author:
+  - rene.samson21@gmail.com
+copyright_owner:
+  - Rene Samson
+license:
+gr_supported_version:
+  - 3.X
+repo: # Put the URL of the repository here
+website: # If you have a separate project website, put it here
+#icon: # Put a URL to a square image here that will be used as an icon
+description: |-
+    DFT implementation that takes 2048 bucket size.....
+file_format: 1
